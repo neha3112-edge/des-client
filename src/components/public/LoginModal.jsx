@@ -1,8 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
-import { Modal, Form, Input, Button, Typography, Space, Message, Divider } from "antd";
-import { UserOutlined, LockOutlined, DatabaseOutlined, GoogleOutlined } from "@ant-design/icons";
+import { Modal, Form, Input, Button, Typography, Space, Divider } from "antd";
+import { UserOutlined, LockOutlined, DatabaseOutlined } from "@ant-design/icons";
 import { useAuth } from "@/context";
 import { useRouter } from "next/navigation";
 

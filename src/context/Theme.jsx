@@ -8,8 +8,8 @@ import { getAntdThemeConfig } from "@/theme";
 const ThemeContext = createContext({
   isDarkMode: true,
   themeMode: "dark",
-  toggleTheme: () => {},
-  setThemeMode: () => {},
+  toggleTheme: () => { },
+  setThemeMode: () => { },
   mounted: false,
 });
 

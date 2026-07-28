@@ -7,9 +7,12 @@ const nextConfig = {
   compiler: {
     removeConsole: process.env.NODE_ENV === "production",
   },
-  experimental: {
-    optimizePackageImports: ["antd", "@ant-design/icons"],
+  modularizeImports: {
+    "@ant-design/icons": {
+      transform: "@ant-design/icons/{{member}}",
+    },
   },
+
 };
 
 export default nextConfig;

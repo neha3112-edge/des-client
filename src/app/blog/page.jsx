@@ -1,11 +1,16 @@
 import React from "react";
-import Blog from "@/components/public/Blog";
+import { PublicLayout, Blog } from "@/components/public";
 
 export const metadata = {
-  title: "Blog & Engineering Insights",
-  description: "Read technical articles, release notes, benchmarks, and database engine architecture posts from the SaralDB engineering team.",
+  title: "Blogs & Articles | Distance Education School",
+  description:
+    "Read updated articles, admission guides, fees, ROI analysis, and career insights for online & distance education courses.",
 };
 
 export default function BlogPage() {
-  return <Blog />;
+  return (
+    <PublicLayout>
+      <Blog />
+    </PublicLayout>
+  );
 }

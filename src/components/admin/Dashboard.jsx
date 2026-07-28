@@ -20,7 +20,6 @@ import {
   ArrowUpOutlined,
   LineChartOutlined,
   CloudServerOutlined,
-  SafetyCertificateOutlined,
 } from "@ant-design/icons";
 import { useTheme } from "@/context";
 
